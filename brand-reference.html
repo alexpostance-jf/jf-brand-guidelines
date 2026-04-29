@@ -1,0 +1,1338 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Journey Further - Brand Reference 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  /* ============================================================
+     Journey Further - Brand Reference v2.0 (2026)
+     Companion to brand-guidelines.md v2.0
+     ============================================================ */
+
+  :root {
+    /* Lead palette */
+    --jf-white: #FFFFFF;
+    --jf-charcoal: #212121;
+    --jf-teal: #47FFCE;
+
+    /* Support palette */
+    --jf-stone: #F3F3F3;
+    --jf-slate: #4B4B4B;
+    --jf-lime: #D4FF8B;
+    --jf-sage: #6BA09D;
+    --jf-purple: #675FEC;
+
+    /* Functional */
+    --jf-grey-mid: #9CA3AF;
+    --jf-border: #E5E7EB;
+
+    /* Type */
+    --jf-font-display: "Söhne Breit", "Manrope", Impact, "Helvetica Neue", Arial, sans-serif;
+    --jf-font-body: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --jf-font-mono: "SF Mono", "Fira Code", monospace;
+
+    /* Spacing */
+    --jf-space-xs: 4px;
+    --jf-space-sm: 8px;
+    --jf-space-md: 16px;
+    --jf-space-lg: 24px;
+    --jf-space-xl: 48px;
+    --jf-space-2xl: 80px;
+
+    /* Radius */
+    --jf-radius-sm: 4px;
+    --jf-radius-md: 8px;
+    --jf-radius-lg: 12px;
+    --jf-radius-xl: 24px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--jf-font-body);
+    font-weight: 400;
+    color: var(--jf-charcoal);
+    background: var(--jf-white);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    font-feature-settings: "tnum" 1;
+  }
+
+  /* ===== Top Nav ===== */
+  .topnav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--jf-white);
+    border-bottom: 1px solid var(--jf-charcoal);
+    padding: 14px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .topnav-brand {
+    font-family: var(--jf-font-display);
+    font-weight: 800;
+    font-size: 14px;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+  }
+  .topnav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    font-size: 13px;
+    font-weight: 500;
+  }
+  .topnav-links a {
+    color: var(--jf-charcoal);
+    text-decoration: none;
+    border-bottom: 1.5px solid transparent;
+    padding-bottom: 1px;
+    transition: border-color 0.15s;
+  }
+  .topnav-links a:hover { border-bottom-color: var(--jf-charcoal); }
+  .topnav-meta { font-size: 12px; color: var(--jf-slate); }
+
+  /* ===== Sections ===== */
+  section {
+    padding: 80px 48px;
+    max-width: 1400px;
+    margin: 0 auto;
+    border-bottom: 1px solid var(--jf-border);
+  }
+  section:last-child { border-bottom: none; }
+
+  .section-tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--jf-slate);
+    margin-bottom: 16px;
+  }
+
+  h1 {
+    font-family: var(--jf-font-display);
+    font-weight: 800;
+    font-size: clamp(48px, 7vw, 96px);
+    line-height: 1;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+  }
+  h2 {
+    font-family: var(--jf-font-body);
+    font-weight: 700;
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+    margin-bottom: 24px;
+  }
+  h3 {
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 1.25;
+    margin-bottom: 12px;
+  }
+  h4 {
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 1.3;
+    margin-bottom: 8px;
+  }
+  p { margin-bottom: 14px; }
+  p.lead {
+    font-size: 20px;
+    line-height: 1.45;
+    max-width: 760px;
+    color: var(--jf-charcoal);
+  }
+  small, .small { font-size: 13px; color: var(--jf-slate); }
+
+  /* ===== Hero ===== */
+  .hero {
+    background: var(--jf-charcoal);
+    color: var(--jf-white);
+    padding: 96px 48px 0;
+    max-width: none;
+    margin: 0;
+    border: none;
+    overflow: hidden;
+  }
+  .hero-inner { max-width: 1400px; margin: 0 auto; }
+  .hero-logo {
+    font-family: var(--jf-font-display);
+    font-weight: 800;
+    font-size: clamp(56px, 12vw, 180px);
+    line-height: 0.9;
+    letter-spacing: -0.01em;
+    text-transform: uppercase;
+    color: var(--jf-white);
+    margin-bottom: 80px;
+  }
+  .horizon-lines {
+    height: 220px;
+    background-image:
+      linear-gradient(to bottom, var(--jf-white) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--jf-white) 1.5px, transparent 1.5px),
+      linear-gradient(to bottom, var(--jf-white) 2px, transparent 2px),
+      linear-gradient(to bottom, var(--jf-white) 2.5px, transparent 2.5px),
+      linear-gradient(to bottom, var(--jf-white) 3px, transparent 3px),
+      linear-gradient(to bottom, var(--jf-white) 4px, transparent 4px),
+      linear-gradient(to bottom, var(--jf-white) 5px, transparent 5px);
+    background-position: 0 0, 0 28px, 0 60px, 0 96px, 0 138px, 0 184px, 0 220px;
+    background-repeat: no-repeat;
+    background-size: 100% 1px, 100% 1.5px, 100% 2px, 100% 2.5px, 100% 3px, 100% 4px, 100% 5px;
+    margin: 0 -48px;
+  }
+  .hero-tagline-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 32px;
+    padding: 32px 0 96px;
+    flex-wrap: wrap;
+  }
+  .hero-tag-meta { font-size: 12px; color: var(--jf-grey-mid); }
+  .hero-tag-meta strong { color: var(--jf-white); }
+
+  /* ===== Horizon-type effect ===== */
+  .horizon-type {
+    font-family: var(--jf-font-display);
+    font-weight: 800;
+    text-transform: uppercase;
+    line-height: 0.95;
+    letter-spacing: -0.01em;
+    background:
+      repeating-linear-gradient(
+        to bottom,
+        currentColor 0,
+        currentColor calc(50% - 1.5px),
+        transparent calc(50% - 1.5px),
+        transparent calc(50% + 1.5px),
+        currentColor calc(50% + 1.5px),
+        currentColor 100%
+      );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+  }
+
+  @supports not (-webkit-background-clip: text) {
+    .horizon-type { color: var(--jf-charcoal); background: none; }
+  }
+
+  /* ===== Manifesto ===== */
+  .manifesto {
+    background: var(--jf-stone);
+    padding: 80px 48px;
+    margin: 0;
+    max-width: none;
+    border: none;
+  }
+  .manifesto-inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+  }
+  .manifesto p {
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 18px;
+  }
+  .manifesto .signoff {
+    font-family: var(--jf-font-display);
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: clamp(28px, 4vw, 48px);
+    line-height: 1.05;
+    margin-top: 48px;
+    grid-column: 1 / -1;
+  }
+  @media (max-width: 880px) {
+    .manifesto-inner { grid-template-columns: 1fr; gap: 0; }
+  }
+
+  /* ===== Frameworks ===== */
+  .three-col {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 32px;
+  }
+  @media (max-width: 880px) { .three-col { grid-template-columns: 1fr; } }
+
+  .pillar-card {
+    border: 1px solid var(--jf-charcoal);
+    padding: 28px;
+    border-radius: var(--jf-radius-lg);
+    background: var(--jf-white);
+  }
+  .pillar-card .num {
+    font-family: var(--jf-font-display);
+    font-weight: 800;
+    font-size: 56px;
+    line-height: 1;
+    margin-bottom: 16px;
+  }
+  .pillar-card.dark { background: var(--jf-charcoal); color: var(--jf-white); border-color: var(--jf-charcoal); }
+  .pillar-card.teal { background: var(--jf-teal); border-color: var(--jf-charcoal); }
+  .pillar-card.lime { background: var(--jf-lime); border-color: var(--jf-charcoal); }
+  .pillar-card.sage { background: var(--jf-sage); border-color: var(--jf-charcoal); color: var(--jf-charcoal); }
+  .pillar-card.purple { background: var(--jf-purple); color: var(--jf-white); border-color: var(--jf-charcoal); }
+  .pillar-card.stone { background: var(--jf-stone); border-color: var(--jf-charcoal); }
+
+  /* ===== Voice pillars ===== */
+  .voice-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  @media (max-width: 1100px) { .voice-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 540px) { .voice-grid { grid-template-columns: 1fr; } }
+  .voice-card {
+    background: var(--jf-charcoal);
+    color: var(--jf-white);
+    border-radius: var(--jf-radius-lg);
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    min-height: 320px;
+  }
+  .voice-card h3 {
+    font-family: var(--jf-font-display);
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 32px;
+    color: var(--jf-teal);
+    margin-bottom: 16px;
+  }
+  .voice-card p { font-size: 14px; line-height: 1.5; }
+  .voice-card .alw, .voice-card .nev { font-size: 13px; }
+  .voice-card .alw { color: var(--jf-teal); margin-top: 24px; }
+  .voice-card .nev { color: var(--jf-grey-mid); margin-top: 8px; }
+  .voice-card .label { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; display: block; margin-bottom: 4px; }
+
+  /* ===== Tables ===== */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 24px 0;
+    font-size: 14px;
+  }
+  th, td {
+    text-align: left;
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--jf-border);
+    vertical-align: top;
+  }
+  th {
+    background: var(--jf-charcoal);
+    color: var(--jf-white);
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  tbody tr:nth-child(even) { background: var(--jf-stone); }
+  tbody tr:hover { background: rgba(71, 255, 206, 0.15); }
+  td.tnum { font-variant-numeric: tabular-nums; }
+  td code, p code { font-family: var(--jf-font-mono); font-size: 13px; background: var(--jf-stone); padding: 1px 6px; border-radius: 3px; }
+  td .strike { color: #b91c1c; }
+  td.strike { color: #b91c1c; }
+  td.strong-good { font-weight: 700; }
+
+  /* ===== Colour swatches ===== */
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-top: 32px;
+  }
+  .swatch {
+    border-radius: var(--jf-radius-lg);
+    overflow: hidden;
+    border: 1px solid var(--jf-border);
+  }
+  .swatch-color {
+    height: 140px;
+    display: flex;
+    align-items: flex-end;
+    padding: 14px;
+  }
+  .swatch-name {
+    font-family: var(--jf-font-display);
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 18px;
+  }
+  .swatch-meta {
+    background: var(--jf-white);
+    padding: 14px;
+    font-size: 12px;
+    line-height: 1.5;
+    color: var(--jf-slate);
+    border-top: 1px solid var(--jf-border);
+  }
+  .swatch-meta div { display: flex; justify-content: space-between; gap: 8px; }
+  .swatch-meta strong { color: var(--jf-charcoal); font-weight: 600; }
+
+  /* ===== Type specimens ===== */
+  .type-specimen {
+    border: 1px solid var(--jf-border);
+    border-radius: var(--jf-radius-lg);
+    padding: 32px;
+    margin-top: 24px;
+    background: var(--jf-white);
+  }
+  .type-specimen.dark { background: var(--jf-charcoal); color: var(--jf-white); border-color: var(--jf-charcoal); }
+  .type-specimen .specimen-label { font-size: 12px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--jf-slate); margin-bottom: 12px; }
+  .type-specimen.dark .specimen-label { color: var(--jf-grey-mid); }
+  .specimen-display {
+    font-family: var(--jf-font-display);
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: clamp(56px, 10vw, 120px);
+    line-height: 0.95;
+    letter-spacing: -0.01em;
+  }
+  .specimen-text-large { font-size: 32px; font-weight: 700; line-height: 1.15; margin-bottom: 8px; }
+  .specimen-text-body { font-size: 16px; line-height: 1.6; max-width: 60ch; }
+
+  /* ===== Logo demo ===== */
+  .logo-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 24px;
+  }
+  @media (max-width: 880px) { .logo-row { grid-template-columns: 1fr; } }
+  .logo-tile {
+    border: 1px solid var(--jf-border);
+    border-radius: var(--jf-radius-lg);
+    padding: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 160px;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .logo-tile.charcoal { background: var(--jf-charcoal); color: var(--jf-white); border-color: var(--jf-charcoal); }
+  .logo-tile.teal { background: var(--jf-teal); border-color: var(--jf-charcoal); }
+  .logo-tile .lockup-h {
+    font-family: var(--jf-font-display);
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 32px;
+    letter-spacing: -0.005em;
+    line-height: 1;
+  }
+  .logo-tile .lockup-s {
+    font-family: var(--jf-font-display);
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 28px;
+    letter-spacing: -0.005em;
+    line-height: 0.95;
+    text-align: center;
+  }
+  .logo-tile .label { font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.7; }
+
+  /* Profile icon */
+  .profile-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: var(--jf-charcoal);
+    overflow: hidden;
+    position: relative;
+  }
+  .profile-icon::after {
+    content: '';
+    position: absolute;
+    bottom: 14px;
+    left: 14px;
+    right: 14px;
+    height: 32px;
+    background-image:
+      linear-gradient(to bottom, var(--jf-white) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--jf-white) 1.5px, transparent 1.5px),
+      linear-gradient(to bottom, var(--jf-white) 2px, transparent 2px),
+      linear-gradient(to bottom, var(--jf-white) 3px, transparent 3px);
+    background-position: 0 0, 0 8px, 0 18px, 0 30px;
+    background-repeat: no-repeat;
+    background-size: 100% 1px, 100% 1.5px, 100% 2px, 100% 3px;
+  }
+  .profile-icon.square { border-radius: var(--jf-radius-md); }
+
+  /* ===== Components ===== */
+  .components-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    margin-top: 32px;
+  }
+  @media (max-width: 880px) { .components-grid { grid-template-columns: 1fr; } }
+
+  .tag {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: var(--jf-radius-md);
+    margin: 4px 6px 4px 0;
+    line-height: 1.3;
+  }
+  .tag-outline { border: 1.5px solid var(--jf-charcoal); color: var(--jf-charcoal); background: transparent; }
+  .tag-charcoal { background: var(--jf-charcoal); color: var(--jf-white); }
+  .tag-lime { background: var(--jf-lime); color: var(--jf-charcoal); }
+  .tag-sage { background: var(--jf-sage); color: var(--jf-charcoal); }
+  .tag-purple { background: var(--jf-purple); color: var(--jf-white); }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 12px 22px;
+    border-radius: var(--jf-radius-md);
+    border: 1.5px solid var(--jf-charcoal);
+    cursor: pointer;
+    text-decoration: none;
+    color: var(--jf-charcoal);
+    margin: 6px 6px 6px 0;
+  }
+  .btn-primary { background: var(--jf-teal); color: var(--jf-charcoal); border-color: var(--jf-charcoal); }
+  .btn-secondary { background: var(--jf-charcoal); color: var(--jf-white); border-color: var(--jf-charcoal); }
+  .btn-outline { background: transparent; }
+  .btn-text { background: transparent; border: none; padding: 8px 0; color: var(--jf-charcoal); }
+
+  .card {
+    background: var(--jf-white);
+    border: 1px solid var(--jf-border);
+    border-radius: var(--jf-radius-lg);
+    padding: 24px;
+  }
+  .card-stat {
+    background: var(--jf-charcoal);
+    color: var(--jf-white);
+    border-radius: var(--jf-radius-lg);
+    padding: 32px;
+    border: 1px solid var(--jf-charcoal);
+  }
+  .card-stat .figure {
+    font-family: var(--jf-font-display);
+    font-weight: 800;
+    font-size: 80px;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    color: var(--jf-teal);
+  }
+  .card-stat .figure-label { font-size: 13px; color: var(--jf-grey-mid); margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--jf-grey-mid); }
+
+  /* ===== Grid demo ===== */
+  .grid-demo {
+    background: var(--jf-charcoal);
+    border-radius: var(--jf-radius-lg);
+    padding: 32px;
+    margin-top: 24px;
+    color: var(--jf-white);
+  }
+  .grid-row {
+    display: grid;
+    gap: 8px;
+    margin-bottom: 24px;
+  }
+  .grid-1-2-3 { grid-template-rows: 1fr 2fr 3fr; height: 240px; }
+  .grid-1-3-2 { grid-template-rows: 1fr 3fr 2fr; height: 240px; }
+  .grid-3-1-2 { grid-template-rows: 3fr 1fr 2fr; height: 240px; }
+  .grid-cell { background: var(--jf-teal); border-radius: 4px; }
+  .grid-trio {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+  @media (max-width: 880px) { .grid-trio { grid-template-columns: 1fr; } }
+  .grid-trio-label { font-size: 12px; font-weight: 600; color: var(--jf-grey-mid); margin-bottom: 8px; }
+  .grid-trio-meta { font-size: 11px; color: var(--jf-grey-mid); margin-top: 8px; }
+
+  /* ===== Before/After voice ===== */
+  .voice-pair {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+  @media (max-width: 880px) { .voice-pair { grid-template-columns: 1fr; } }
+  .voice-pair-cell {
+    border-radius: var(--jf-radius-md);
+    padding: 18px 20px;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  .voice-pair-cell .label { font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 8px; display: block; }
+  .voice-pair-cell.before { background: #fef2f2; border: 1px solid #fecaca; color: #7f1d1d; }
+  .voice-pair-cell.after { background: rgba(71, 255, 206, 0.18); border: 1px solid var(--jf-charcoal); color: var(--jf-charcoal); }
+  .voice-pair-cell.before .label { color: #b91c1c; }
+  .voice-pair-cell.after .label { color: var(--jf-charcoal); }
+
+  /* ===== Checklist ===== */
+  .checklist {
+    background: var(--jf-stone);
+    border-radius: var(--jf-radius-lg);
+    padding: 32px;
+    margin-top: 24px;
+  }
+  .checklist h3 {
+    font-family: var(--jf-font-display);
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 18px;
+    margin-top: 24px;
+    margin-bottom: 8px;
+  }
+  .checklist h3:first-child { margin-top: 0; }
+  .checklist ul { list-style: none; padding-left: 0; }
+  .checklist li {
+    padding: 6px 0 6px 28px;
+    position: relative;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  .checklist li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 9px;
+    width: 16px;
+    height: 16px;
+    border: 1.5px solid var(--jf-charcoal);
+    border-radius: 3px;
+    background: var(--jf-white);
+  }
+
+  /* ===== Footer ===== */
+  footer {
+    background: var(--jf-charcoal);
+    color: var(--jf-white);
+    padding: 64px 48px;
+    text-align: left;
+  }
+  footer .footer-inner { max-width: 1400px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr; gap: 64px; }
+  @media (max-width: 880px) { footer .footer-inner { grid-template-columns: 1fr; gap: 32px; } }
+  footer h2 {
+    font-family: var(--jf-font-display);
+    font-weight: 800;
+    text-transform: uppercase;
+    color: var(--jf-white);
+    font-size: clamp(32px, 4vw, 56px);
+  }
+  footer p { color: var(--jf-grey-mid); }
+  footer a { color: var(--jf-teal); text-decoration: none; }
+  footer .meta { font-size: 12px; color: var(--jf-grey-mid); margin-top: 24px; }
+
+  /* ===== Misc helpers ===== */
+  .callout {
+    background: var(--jf-stone);
+    border-left: 4px solid var(--jf-teal);
+    padding: 16px 20px;
+    margin: 20px 0;
+    font-size: 14px;
+    border-radius: 0 var(--jf-radius-md) var(--jf-radius-md) 0;
+  }
+  .callout strong { font-weight: 700; }
+
+  .arrow-glyph { display: inline-block; transform: translateY(1px); margin-left: 4px; }
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     TOP NAV
+     ============================================================ -->
+<nav class="topnav">
+  <div class="topnav-brand">JF - Brand Reference</div>
+  <div class="topnav-links">
+    <a href="#positioning">Positioning</a>
+    <a href="#frameworks">Terrain &amp; Engine</a>
+    <a href="#voice">Voice</a>
+    <a href="#language">Language</a>
+    <a href="#colour">Colour</a>
+    <a href="#typography">Typography</a>
+    <a href="#logo">Logo</a>
+    <a href="#components">Components</a>
+    <a href="#layouts">Layouts</a>
+    <a href="#examples">Examples</a>
+    <a href="#checklist">Checklist</a>
+  </div>
+  <div class="topnav-meta">v2.0 · 2026-04-29</div>
+</nav>
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-logo">JOURNEY FURTHER</div>
+    <div class="horizon-lines"></div>
+    <div class="hero-tagline-row">
+      <div class="hero-tag-meta"><strong>Brand Guidelines 2026</strong><br>Visual Reference v2.0</div>
+      <div class="hero-tag-meta"><strong>Companion to</strong><br>brand-guidelines.md</div>
+      <div class="hero-tag-meta"><strong>Owner</strong><br>Victoria Clayton, Marketing Director</div>
+    </div>
+  </div>
+</header>
+
+<!-- Manifesto -->
+<section class="manifesto">
+  <div class="manifesto-inner">
+    <div>
+      <span class="section-tag">Manifesto</span>
+      <p>You started by mastering performance. Clicks became conversions. ROAS became your north star. Every pound accountable. Every decision backed by data. Those principles shaped you, and they still do.</p>
+      <p>But when the market changed, you moved with it. You learned to shape the message, not just measure the outcome. To balance brand and performance. To think in short-term impact and long-term equity. Owning the whole funnel, not just closing it.</p>
+    </div>
+    <div>
+      <p>And now the landscape is shifting again. Gatekeepers rewriting who gets seen. Funnels collapsing into moments. Discovery and decision happening at once. What worked yesterday won't hold tomorrow.</p>
+      <p>But adaptation is what you do. You evolved once. You evolved again. And you'll keep evolving as fast as the world around you. Because change isn't a threat. It's where you thrive.</p>
+    </div>
+    <div class="signoff horizon-type">Never settle. Journey further.</div>
+  </div>
+</section>
+
+<!-- ============================================================
+     POSITIONING
+     ============================================================ -->
+<section id="positioning">
+  <span class="section-tag">01 - Positioning</span>
+  <h2>A discovery-led growth partner for brands that never settle.</h2>
+  <p class="lead">Journey Further is a full-service agency taking ambitious brands beyond performance. Founded in 2017, with offices in Leeds, London, Manchester, and New York. 180+ specialists.</p>
+
+  <div class="three-col">
+    <div class="pillar-card stone">
+      <span class="section-tag" style="margin-bottom: 8px;">Slogan</span>
+      <h3 style="font-family: var(--jf-font-display); font-weight: 800; text-transform: uppercase; font-size: 28px;">Never settle.<br>Journey further.</h3>
+      <p class="small" style="margin-top: 12px;">Use "Never settle" alone where awareness is high. Pair the full slogan where it isn't.</p>
+    </div>
+    <div class="pillar-card">
+      <span class="section-tag" style="margin-bottom: 8px;">Positioning Statement</span>
+      <p style="font-size: 18px; line-height: 1.4;"><strong>Journey Further is a discovery-led growth partner for brands that never settle.</strong></p>
+      <p style="font-size: 18px; line-height: 1.4; margin-top: 12px;">Move in step with how discovery happens next.</p>
+    </div>
+    <div class="pillar-card teal">
+      <span class="section-tag" style="margin-bottom: 8px;">Ethos</span>
+      <h3 style="font-family: var(--jf-font-display); font-weight: 800; text-transform: uppercase; font-size: 36px; line-height: 1;">Never Settle</h3>
+      <p class="small" style="margin-top: 12px; color: var(--jf-charcoal);">The driving force. Replaces the legacy "Beyond Performance" framing.</p>
+    </div>
+  </div>
+
+  <h3 style="margin-top: 48px;">The Strategic Hierarchy</h3>
+  <p>Use these three terms precisely. They distinguish our proposition, our work, and the client's result.</p>
+  <table>
+    <thead>
+      <tr><th>Term</th><th>Usage</th><th>Definition</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Discovery</strong></td><td>Primary - "Why"</td><td>The fundamental strategic framework for growth in a machine-mediated world.</td></tr>
+      <tr><td><strong>Discoverability</strong></td><td>Secondary - "How"</td><td>The measurable property of a brand we improve using Map / Means / Metrics.</td></tr>
+      <tr><td><strong>Discovered</strong></td><td>Punchy statements - "Result"</td><td>The final state where visibility turns into undeniable demand.</td></tr>
+    </tbody>
+  </table>
+  <div class="callout"><strong>Internal preference:</strong> in JF-internal docs, default to "Discovery" over "Discoverability" wherever both could work.</div>
+</section>
+
+<!-- ============================================================
+     FRAMEWORKS
+     ============================================================ -->
+<section id="frameworks">
+  <span class="section-tag">02 - The Terrain &amp; The Engine</span>
+  <h2>Two interlocking systems create the conditions for Discovery.</h2>
+
+  <h3 style="margin-top: 48px;">The Terrain - The Consumer Journey</h3>
+  <p>Found, Understood, Chosen are the dimensions of the modern consumer journey. They form the components of discoverability.</p>
+  <div class="three-col">
+    <div class="pillar-card teal">
+      <div class="num">F</div>
+      <h3>Found</h3>
+      <p class="small">Probability of encounter. Are you present on the surfaces where discovery begins?</p>
+    </div>
+    <div class="pillar-card lime">
+      <div class="num">U</div>
+      <h3>Understood</h3>
+      <p class="small">Probability of classification (by humans <strong>and</strong> machines). Do the systems correctly interpret who you are for?</p>
+    </div>
+    <div class="pillar-card sage">
+      <div class="num">C</div>
+      <h3>Chosen</h3>
+      <p class="small">Probability of demand. Is your discovery turning into preference and compounding growth?</p>
+    </div>
+  </div>
+
+  <h3 style="margin-top: 48px;">The Engine - Our Solution</h3>
+  <p>Map, Means, Metrics is the operational process we use to improve a brand's standing within the terrain.</p>
+  <div class="three-col">
+    <div class="pillar-card dark">
+      <div class="num horizon-type" style="color: var(--jf-white); font-size: 56px;">MAP</div>
+      <h3 style="color: var(--jf-teal);">Map the terrain</h3>
+      <p class="small" style="color: var(--jf-grey-mid);">Use Salient and the Relative Discovery Score (RDS) to cut through the signals shaping discovery, identify constraints, and chart the ideal course. We don't just audit; we chart.</p>
+    </div>
+    <div class="pillar-card dark">
+      <div class="num horizon-type" style="color: var(--jf-white); font-size: 56px;">MEANS</div>
+      <h3 style="color: var(--jf-teal);">Turn insight into action</h3>
+      <p class="small" style="color: var(--jf-grey-mid);">Deploy specialised expertise and technology to fix the constraints identified. We engineer discovery; we don't just run campaigns.</p>
+    </div>
+    <div class="pillar-card dark">
+      <div class="num horizon-type" style="color: var(--jf-white); font-size: 56px;">METRICS</div>
+      <h3 style="color: var(--jf-teal);">Prove what matters</h3>
+      <p class="small" style="color: var(--jf-grey-mid);">Track RDS movement to see what's moving the needle, double down fast, and prove our actions are delivering Momentum before revenue moves.</p>
+    </div>
+  </div>
+
+  <h3 style="margin-top: 48px;">The Discovery Gap (prospect framing)</h3>
+  <p>When speaking to prospects, frame the challenge around the disconnect between a brand's static presence and the algorithms that now control the market.</p>
+  <table>
+    <tbody>
+      <tr><td style="width: 140px;"><strong>The Hook</strong></td><td>The terrain is shifting; your strategy should too.</td></tr>
+      <tr><td><strong>The Stakes</strong></td><td>Being seen is not the same as being discovered.</td></tr>
+      <tr><td><strong>The Solution</strong></td><td>We don't just pull levers; we strengthen the conditions for growth.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ============================================================
+     VOICE
+     ============================================================ -->
+<section id="voice">
+  <span class="section-tag">03 - Voice</span>
+  <h2>Our voice is constant. Tone shifts by audience and context.</h2>
+  <p class="lead">Source: Journey Further Tone of Voice Guidelines 2025 (still valid in 2026).</p>
+
+  <div class="voice-grid" style="margin-top: 32px;">
+    <article class="voice-card">
+      <h3>Positive</h3>
+      <p>Where others see challenges, we see opportunity. The positive voice in the room, already looking for solutions.</p>
+      <div class="alw"><span class="label">We are always</span>Uplifting, Celebratory, Ambitious</div>
+      <div class="nev"><span class="label">We are never</span>Negative, Undermining, Conceited</div>
+    </article>
+    <article class="voice-card">
+      <h3>Concise</h3>
+      <p>In an industry full of jargon, we make the complex simple. When we speak, you don't need a doctorate to listen.</p>
+      <div class="alw"><span class="label">We are always</span>Concise, Approachable, Direct</div>
+      <div class="nev"><span class="label">We are never</span>Superfluous, Complex, Intimidating</div>
+    </article>
+    <article class="voice-card">
+      <h3>Provocative</h3>
+      <p>JF was built to do things differently. We challenge (with care) things that are blindly accepted, and we point out a better way.</p>
+      <div class="alw"><span class="label">We are always</span>Candid, Confident, Affable</div>
+      <div class="nev"><span class="label">We are never</span>Argumentative, Sarcastic, Disrespectful</div>
+    </article>
+    <article class="voice-card">
+      <h3>Human</h3>
+      <p>At our core we're humans speaking to humans. Conversational, not instructive. The ones who pick up the phone in a world of chatbots.</p>
+      <div class="alw"><span class="label">We are always</span>Warm, Friendly, Empathetic</div>
+      <div class="nev"><span class="label">We are never</span>Cold, Corporate, Sterile</div>
+    </article>
+  </div>
+
+  <h3 style="margin-top: 64px;">The Seven Language Rules</h3>
+  <table>
+    <thead>
+      <tr><th>Rule</th><th>Don't</th><th>Do</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Be Human</strong></td><td>"Respond to queries"</td><td>"Answer questions"</td></tr>
+      <tr><td><strong>Be Inspiring</strong></td><td>"We improved ROAS."</td><td>"We didn't just improve ROAS; we freed up budget to make impact elsewhere."</td></tr>
+      <tr><td><strong>Be Direct</strong></td><td>"We think this will make an impact."</td><td>"This will make an impact."</td></tr>
+      <tr><td><strong>Be Inclusive</strong></td><td>Exclusionary, ableist, or misgendering language.</td><td>If on the fence, find another word.</td></tr>
+      <tr><td><strong>Be People First</strong></td><td>"A new approach was implemented by our team."</td><td>"We implemented a new approach."</td></tr>
+      <tr><td><strong>Be Clear</strong></td><td>Add unnecessary words.</td><td>Cut to the simplest form.</td></tr>
+      <tr><td><strong>Be Championing</strong></td><td>"No one else is doing this."</td><td>"We're leading the charge."</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ============================================================
+     LANGUAGE
+     ============================================================ -->
+<section id="language">
+  <span class="section-tag">04 - Language</span>
+  <h2>Move from generic agency jargon to outcome-oriented JF language.</h2>
+
+  <h3 style="margin-top: 32px;">Audience-specific language</h3>
+  <table>
+    <thead>
+      <tr><th style="width: 22%;">Audience</th><th style="width: 22%;">Priority</th><th>What we lean into</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Internal teams</strong></td><td>Simplicity &amp; Clarity</td><td>Remove jargony project names and acronyms. Shared, professional vocabulary focused on client outcomes.</td></tr>
+      <tr><td><strong>Future hires</strong></td><td>Never Settle</td><td>Speak about the "Edge of Potential" and our role as a "Discovery-led Growth Partner." Attract people who want to build the future of the industry.</td></tr>
+      <tr><td><strong>Current clients</strong></td><td>Momentum</td><td>Move from "Audits" toward "Roadmaps" and "Opportunity Analysis." Use Map / Means / Metrics to show how we move their RDS.</td></tr>
+      <tr><td><strong>Prospective clients</strong></td><td>Provocative &amp; Solution-First</td><td>Lead with the Discovery Gap. Use Found / Understood / Chosen to challenge their current strategy.</td></tr>
+    </tbody>
+  </table>
+
+  <h3 style="margin-top: 48px;">The "Instead Of" migration table</h3>
+  <p class="small">Apply this when reviewing or rewriting any content. This is the source-of-truth for language replacement (and the brand-rebrander tool).</p>
+  <table>
+    <thead>
+      <tr><th style="width: 28%;">Instead of</th><th style="width: 28%;">We say</th><th>Why</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="strike">Beyond Performance</td><td class="strong-good">Never Settle</td><td>"Beyond performance" is an unclear destination; "Never Settle" is our ethos.</td></tr>
+      <tr><td class="strike">Designed for Discoverability</td><td class="strong-good">Discovery-led growth partner / We engineer discovery</td><td>Old positioning, replaced.</td></tr>
+      <tr><td class="strike">Performance Brand Agency</td><td class="strong-good">Discovery-led growth partner</td><td>Old category descriptor, replaced.</td></tr>
+      <tr><td class="strike">Audit (SEO Audit, PPC Audit)</td><td class="strong-good">Opportunity Analysis or Road Map</td><td>"Audit" is backward-looking; "Road Map" is a forward-facing growth strategy.</td></tr>
+      <tr><td class="strike">PPC / SEO / Paid Social Management</td><td class="strong-good">Discovery engineering</td><td>Shifts the focus from the channel to the objective.</td></tr>
+      <tr><td class="strike">Top / Middle / Bottom of Funnel</td><td class="strong-good">Right time, right context</td><td>Predictable funnels are dead; discovery happens in fragments across algorithms and platforms.</td></tr>
+      <tr><td class="strike">Optimize PPC / SEO / Paid Social</td><td class="strong-good">Engineer discovery through PPC / SEO / Paid Social</td><td>"Optimize" is non-specific.</td></tr>
+      <tr><td class="strike">MASTERPIECE / CRAFT / Creative OS</td><td class="strong-good">(Drop. Do not use sub-branded process names.)</td><td>Prospects care about results, not internal process names.</td></tr>
+      <tr><td class="strike">Feeds, Marketplaces, Platforms, Search</td><td class="strong-good">Machines, agents, surfaces, LLMs</td><td>Modern language reflecting the modern landscape.</td></tr>
+      <tr><td class="strike">"RDS improved 10 points"</td><td class="strong-good">"We capitalised on the opportunities RDS identified. Leading indicators predict X% improvement."</td><td>Always link the work back to commercial outcome.</td></tr>
+    </tbody>
+  </table>
+
+  <h3 style="margin-top: 48px;">Banned phrases</h3>
+  <div class="components-grid">
+    <div class="card">
+      <h4>Corporate filler</h4>
+      <p class="small">"I hope this email finds you well" · "As you are no doubt aware" · "At the end of the day" · "Going forward" · "Circle back" / "Touch base" / "Reach out" · "Synergy" · "Deep dive" (noun) · "Low-hanging fruit" · "Moving the needle"</p>
+    </div>
+    <div class="card">
+      <h4>Vague hedging</h4>
+      <p class="small">"Results may vary" · "We think / we feel / we believe" (when recommending) · "Best-in-class" · "World-class" · "Cutting-edge" · "Next-generation" · "Revolutionary" · "Game-changing"</p>
+    </div>
+    <div class="card">
+      <h4>Jargon to replace</h4>
+      <p class="small">"Leverage" → use · "Utilise" → use · "Holistic" → describe what you mean · "Full-funnel methodology" → describe the work (the audience descriptor "digital-native full-funnel marketers" is allowed) · "Omnichannel" → only in technical contexts</p>
+    </div>
+    <div class="card">
+      <h4>Weak openers</h4>
+      <p class="small">"We are pleased to..." · "We are delighted to..." · "Please find attached..." · "I just wanted to..." · "Just reaching out to..."</p>
+    </div>
+  </div>
+
+  <div class="callout" style="margin-top: 32px;"><strong>Punctuation:</strong> em dashes are banned in written artefacts. Use regular hyphens (-) or restructure. JF house style.</div>
+  <div class="callout"><strong>British English</strong> by default (organise, colour, centre, dialogue, mobile, fortnight, whilst, autumn, 17 April 2026). Match the audience for US client work.</div>
+</section>
+
+<!-- ============================================================
+     COLOUR
+     ============================================================ -->
+<section id="colour">
+  <span class="section-tag">05 - Colour</span>
+  <h2>A limited palette gives us distinction.</h2>
+  <p class="lead">Lead with neutrals (White and Charcoal). Teal adds vibrancy and structure. Support colours add range, used sparingly.</p>
+
+  <h3 style="margin-top: 48px;">Lead palette</h3>
+  <div class="palette-grid">
+    <div class="swatch">
+      <div class="swatch-color" style="background: var(--jf-white); border-bottom: 1px solid var(--jf-border);"><span class="swatch-name" style="color: var(--jf-charcoal);">White</span></div>
+      <div class="swatch-meta">
+        <div><strong>HEX</strong><code>#FFFFFF</code></div>
+        <div><strong>RGB</strong><span>255 255 255</span></div>
+        <div><strong>PMS</strong><span>N/A</span></div>
+        <div><strong>CMYK</strong><span>0 0 0 0</span></div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background: var(--jf-charcoal);"><span class="swatch-name" style="color: var(--jf-white);">Charcoal</span></div>
+      <div class="swatch-meta">
+        <div><strong>HEX</strong><code>#212121</code></div>
+        <div><strong>RGB</strong><span>33 33 33</span></div>
+        <div><strong>PMS</strong><span>Black 3 C</span></div>
+        <div><strong>CMYK</strong><span>0 0 0 94</span></div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background: var(--jf-teal);"><span class="swatch-name" style="color: var(--jf-charcoal);">Teal</span></div>
+      <div class="swatch-meta">
+        <div><strong>HEX</strong><code>#47FFCE</code></div>
+        <div><strong>RGB</strong><span>71 255 206</span></div>
+        <div><strong>PMS</strong><span>3385 C</span></div>
+        <div><strong>CMYK</strong><span>64 0 45 0</span></div>
+      </div>
+    </div>
+  </div>
+  <p class="small" style="margin-top: 16px;">Use Teal sparingly. It should never outweigh Charcoal and White in a multi-page document.</p>
+
+  <h3 style="margin-top: 48px;">Support palette</h3>
+  <div class="palette-grid">
+    <div class="swatch">
+      <div class="swatch-color" style="background: var(--jf-stone);"><span class="swatch-name" style="color: var(--jf-charcoal);">Stone</span></div>
+      <div class="swatch-meta">
+        <div><strong>HEX</strong><code>#F3F3F3</code></div>
+        <div><strong>RGB</strong><span>243 243 243</span></div>
+        <div><strong>PMS</strong><span>Cool Gray 1 C</span></div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background: var(--jf-slate);"><span class="swatch-name" style="color: var(--jf-white);">Slate</span></div>
+      <div class="swatch-meta">
+        <div><strong>HEX</strong><code>#4B4B4B</code></div>
+        <div><strong>RGB</strong><span>75 75 75</span></div>
+        <div><strong>PMS</strong><span>Cool Gray 10 C</span></div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background: var(--jf-lime);"><span class="swatch-name" style="color: var(--jf-charcoal);">Lime</span></div>
+      <div class="swatch-meta">
+        <div><strong>HEX</strong><code>#D4FF8B</code></div>
+        <div><strong>RGB</strong><span>212 255 139</span></div>
+        <div><strong>PMS</strong><span>374 C</span></div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background: var(--jf-sage);"><span class="swatch-name" style="color: var(--jf-charcoal);">Sage</span></div>
+      <div class="swatch-meta">
+        <div><strong>HEX</strong><code>#6BA09D</code></div>
+        <div><strong>RGB</strong><span>107 160 157</span></div>
+        <div><strong>PMS</strong><span>624 C</span></div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background: var(--jf-purple);"><span class="swatch-name" style="color: var(--jf-white);">Purple</span></div>
+      <div class="swatch-meta">
+        <div><strong>HEX</strong><code>#675FEC</code></div>
+        <div><strong>RGB</strong><span>103 95 236</span></div>
+        <div><strong>PMS</strong><span>2725 C</span></div>
+      </div>
+    </div>
+  </div>
+  <p class="small" style="margin-top: 16px;">Use Lime, Sage, and Purple sparingly. Tints can support data visualisation.</p>
+
+  <div class="callout" style="margin-top: 32px;">
+    <strong>Retired:</strong> Electric Violet <code>#6325F4</code>, Paris M <code>#2B0573</code>, Biloba Flower <code>#A98EEB</code>. The new Purple <code>#675FEC</code> is a <em>support</em> colour only and should never feature as a hero or background.
+  </div>
+</section>
+
+<!-- ============================================================
+     TYPOGRAPHY
+     ============================================================ -->
+<section id="typography">
+  <span class="section-tag">06 - Typography</span>
+  <h2>Display + text: a system built for clarity and impact.</h2>
+
+  <div class="type-specimen dark">
+    <div class="specimen-label">Display - Söhne Breit Fett (licensed, design team only)</div>
+    <div class="specimen-display">NEVER<br>SETTLE</div>
+    <p class="small" style="margin-top: 24px; color: var(--jf-grey-mid);">Set in all caps. Use sparingly for key statements, headlines, statistics. The basis for Horizon-type cropping. Web fallback shown here uses Manrope ExtraBold.</p>
+  </div>
+
+  <div class="type-specimen">
+    <div class="specimen-label">Text - Manrope (free Google font, Regular &amp; Bold)</div>
+    <div class="specimen-text-large">We engineer discovery.</div>
+    <p class="specimen-text-body">Designed for clarity and rhythm. Simple, friendly, and easy to read across formats. Use sentence case to aid readability. Left-aligned text for clarity, especially in longer copy. Avoid tight tracking. Headlines should feel strong, never shouty.</p>
+    <p class="specimen-text-body" style="margin-top: 16px;"><strong>Bold for emphasis.</strong> Build hierarchy through scale and simple weight changes, not size alone. Maintain generous line spacing for legibility.</p>
+  </div>
+
+  <h3 style="margin-top: 48px;">Type system in use</h3>
+  <table>
+    <thead>
+      <tr><th>Element</th><th>Font</th><th>Weight</th><th>Use</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Page furniture</td><td>Manrope</td><td>Regular</td><td>Page numbers, content type tags, slugs</td></tr>
+      <tr><td>Headlines</td><td>Manrope</td><td>Bold</td><td>H1-H3</td></tr>
+      <tr><td>Lead-ins / Quotes</td><td>Manrope</td><td>Regular (Bold for emphasis)</td><td>Pull quotes, intros</td></tr>
+      <tr><td>Body copy</td><td>Manrope</td><td>Regular (Bold for emphasis)</td><td>Paragraphs, lists, tables</td></tr>
+      <tr><td>Statistics</td><td>Manrope</td><td>Bold</td><td>KPIs, percentages, hero numbers</td></tr>
+      <tr><td>Signature display</td><td>Söhne Breit Fett</td><td>Fett (all caps)</td><td>NEVER SETTLE, large numerals, hero typography</td></tr>
+    </tbody>
+  </table>
+
+  <h3 style="margin-top: 48px;">Numerals at scale</h3>
+  <div class="three-col">
+    <div class="card-stat">
+      <div class="figure">↑31%</div>
+      <div class="figure-label">Surge in Boots Hearingcare bookings</div>
+    </div>
+    <div class="card-stat">
+      <div class="figure">↑52.5%</div>
+      <div class="figure-label">Lusso non-brand traffic</div>
+    </div>
+    <div class="card-stat">
+      <div class="figure">+109%</div>
+      <div class="figure-label">Barbour non-brand traffic, 12 months</div>
+    </div>
+  </div>
+
+  <h3 style="margin-top: 48px;">Horizon type</h3>
+  <p>A visual expression applied to key words or numerals - cropped progressive proportions of the display font, spaced to reflect the Horizon graphic in negative space. Use sparingly.</p>
+  <div class="type-specimen dark" style="margin-top: 24px; text-align: center; padding: 64px 32px;">
+    <div class="horizon-type" style="color: var(--jf-white); font-size: clamp(64px, 12vw, 160px);">NEVER SETTLE</div>
+  </div>
+</section>
+
+<!-- ============================================================
+     LOGO
+     ============================================================ -->
+<section id="logo">
+  <span class="section-tag">07 - Logo</span>
+  <h2>The wordmark: confident, balanced, precise.</h2>
+  <p class="lead">All-caps wordmark in Söhne Breit Fett. Two formats - horizontal (preferred) and stacked. Charcoal or White only. No tints, gradients, or other colour versions.</p>
+
+  <h3 style="margin-top: 48px;">Formats</h3>
+  <div class="logo-row">
+    <div class="logo-tile">
+      <div class="lockup-h">JOURNEY FURTHER</div>
+      <div class="label">Horizontal · preferred</div>
+    </div>
+    <div class="logo-tile">
+      <div class="lockup-s">JOURNEY<br>FURTHER</div>
+      <div class="label">Stacked · for tight space</div>
+    </div>
+    <div class="logo-tile" style="flex-direction: row; gap: 24px;">
+      <div class="profile-icon"></div>
+      <div class="profile-icon square"></div>
+    </div>
+  </div>
+
+  <h3 style="margin-top: 48px;">Colourways &amp; approved backgrounds</h3>
+  <div class="logo-row">
+    <div class="logo-tile"><div class="lockup-h">JOURNEY FURTHER</div><div class="label">Charcoal on White</div></div>
+    <div class="logo-tile charcoal"><div class="lockup-h">JOURNEY FURTHER</div><div class="label" style="color: var(--jf-grey-mid);">White on Charcoal</div></div>
+    <div class="logo-tile teal"><div class="lockup-h">JOURNEY FURTHER</div><div class="label">Charcoal on Teal</div></div>
+  </div>
+
+  <div class="callout" style="margin-top: 32px;">
+    <strong>Rules.</strong> Always use master artwork. Never distort, rotate, recolour, or recreate. Minimum size: horizontal 150px / 30mm, stacked 80px / 20mm. Exclusion zone: use the height of the "N" as a guide for clear space.
+  </div>
+
+  <h3 style="margin-top: 48px;">Co-branding lock-up</h3>
+  <p>Equal weighting and clear space. Connect logos with a geometric "X" formed from keylines.</p>
+  <div class="logo-tile" style="margin-top: 16px; gap: 32px; flex-direction: row;">
+    <div class="lockup-s">JOURNEY<br>FURTHER</div>
+    <div style="font-size: 32px; font-weight: 300;">×</div>
+    <div style="font-family: var(--jf-font-display); font-weight: 800; font-size: 24px; letter-spacing: 0.04em;">CLIENT BRAND</div>
+  </div>
+</section>
+
+<!-- ============================================================
+     COMPONENTS
+     ============================================================ -->
+<section id="components">
+  <span class="section-tag">08 - Components</span>
+  <h2>Tags, buttons, cards.</h2>
+
+  <h3 style="margin-top: 32px;">Tags</h3>
+  <p class="small">Use Lime, Sage, Purple to label and categorise content. Charcoal-filled and white-outlined are also valid. Rounded corners, sentence case.</p>
+  <div style="margin-top: 12px;">
+    <span class="tag tag-outline">Tag</span>
+    <span class="tag tag-charcoal">Tag</span>
+    <span class="tag tag-lime">Digital PR</span>
+    <span class="tag tag-sage">Multi-cat</span>
+    <span class="tag tag-purple">Case Study</span>
+    <span class="tag tag-lime">Retail</span>
+  </div>
+
+  <h3 style="margin-top: 48px;">Buttons</h3>
+  <p class="small">Primary CTAs use Teal. Secondary and outlined for additional hierarchy. Tertiary as a text link with arrow glyph.</p>
+  <div style="margin-top: 12px;">
+    <a class="btn btn-primary" href="#">Get in touch <span class="arrow-glyph">→</span></a>
+    <a class="btn btn-secondary" href="#">Read the report <span class="arrow-glyph">→</span></a>
+    <a class="btn btn-outline" href="#">View capabilities</a>
+    <a class="btn btn-text" href="#">Read our blog <span class="arrow-glyph">→</span></a>
+  </div>
+
+  <h3 style="margin-top: 48px;">Cards &amp; data emphasis</h3>
+  <div class="components-grid">
+    <div class="card">
+      <span class="tag tag-purple" style="margin-bottom: 16px;">Case Study</span>
+      <h3>Boots Hearingcare</h3>
+      <p style="font-size: 14px; margin-top: 8px;">Like most brands, Boots Hearingcare came to us with ambitious growth targets. We engineered Discovery across organic and paid surfaces without increasing investment.</p>
+      <div style="display: flex; gap: 24px; margin-top: 20px;">
+        <div><strong style="font-size: 28px; font-family: var(--jf-font-display);">↑31%</strong><div class="small">Surge in bookings</div></div>
+        <div><strong style="font-size: 28px; font-family: var(--jf-font-display);">↑20%</strong><div class="small">CPA cost saving</div></div>
+      </div>
+    </div>
+    <div class="card-stat">
+      <div class="figure">↑52.5%</div>
+      <div class="figure-label">Lusso non-brand traffic. The result of an engineered Discovery strategy across organic and digital PR.</div>
+    </div>
+  </div>
+
+  <h3 style="margin-top: 48px;">Image frames</h3>
+  <p class="small">Two options - full bleed (edge-to-edge) or rounded corners. Avoid overly soft corners; ensure frames work with the grid.</p>
+  <div class="components-grid" style="margin-top: 16px;">
+    <div style="border-radius: var(--jf-radius-lg); height: 200px; background: linear-gradient(135deg, var(--jf-charcoal), var(--jf-slate)); display: flex; align-items: flex-end; padding: 20px;"><span style="color: var(--jf-white); font-size: 12px; font-weight: 600;">Rounded corners</span></div>
+    <div style="height: 200px; background: linear-gradient(135deg, var(--jf-teal), var(--jf-sage)); display: flex; align-items: flex-end; padding: 20px;"><span style="color: var(--jf-charcoal); font-size: 12px; font-weight: 600;">Full bleed</span></div>
+  </div>
+</section>
+
+<!-- ============================================================
+     LAYOUTS
+     ============================================================ -->
+<section id="layouts">
+  <span class="section-tag">09 - Layouts &amp; Grids</span>
+  <h2>Inspired by the Horizon graphic.</h2>
+  <p class="lead">Layouts use a flexible grid that organises content in digestible sections. Three content blocks max per main area. Lead with ascending proportions for first interactions of the brand; reorder for variety in frequently-updated communications.</p>
+
+  <div class="grid-demo">
+    <div class="grid-trio">
+      <div>
+        <div class="grid-trio-label">Ascending order (preferred)</div>
+        <div class="grid-row grid-1-2-3"><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div></div>
+        <div class="grid-trio-meta">1 : 2 : 3 ratio</div>
+      </div>
+      <div>
+        <div class="grid-trio-label">Shuffle</div>
+        <div class="grid-row grid-1-3-2"><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div></div>
+        <div class="grid-trio-meta">1 : 3 : 2 ratio</div>
+      </div>
+      <div>
+        <div class="grid-trio-label">Shuffle</div>
+        <div class="grid-row grid-3-1-2"><div class="grid-cell"></div><div class="grid-cell"></div><div class="grid-cell"></div></div>
+        <div class="grid-trio-meta">3 : 1 : 2 ratio</div>
+      </div>
+    </div>
+  </div>
+
+  <table>
+    <thead><tr><th>Format</th><th>Ratio</th><th>Use for</th></tr></thead>
+    <tbody>
+      <tr><td>1:1 social post</td><td class="tnum">1 : 2 : 3</td><td>Square social, simple content blocks</td></tr>
+      <tr><td>16:9 presentation</td><td class="tnum">1 : 2 : 3 scaled</td><td>Slides, landscape canvases</td></tr>
+      <tr><td>A4 portrait</td><td class="tnum">1 : 4 : 8</td><td>Reports, documents</td></tr>
+    </tbody>
+  </table>
+
+  <h3 style="margin-top: 48px;">Photography moods</h3>
+  <p>Two distinct streams. Both authentic and human.</p>
+  <div class="components-grid">
+    <div class="card">
+      <h4>Client photography</h4>
+      <p class="small">Showcases outcomes and impact. Striking, story-driven moments. Energy, emotion, dynamic. Natural colour balance, avoid over-saturation.</p>
+    </div>
+    <div class="card">
+      <h4>People &amp; Process</h4>
+      <p class="small">Behind-the-scenes. Light, natural, Scandinavian-inspired. Open spaces, soft tones, calm clarity. Genuine, in-the-moment interactions.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     EXAMPLES
+     ============================================================ -->
+<section id="examples">
+  <span class="section-tag">10 - Examples</span>
+  <h2>Before &amp; after.</h2>
+  <p class="lead">The transformation matters more than any single line.</p>
+
+  <div class="voice-pair">
+    <div class="voice-pair-cell before"><span class="label">❌ Before - Pitch opening</span>"We are delighted to have the opportunity to present our comprehensive strategic recommendations to further enhance your brand's digital footprint across multiple channels."</div>
+    <div class="voice-pair-cell after"><span class="label">✅ After</span>"Here's how we'll grow your brand 30% in 90 days."</div>
+  </div>
+
+  <div class="voice-pair">
+    <div class="voice-pair-cell before"><span class="label">❌ Before - Client update email</span>"I hope this email finds you well. I wanted to reach out to provide a brief update on the progress of our ongoing campaign activities this week."</div>
+    <div class="voice-pair-cell after"><span class="label">✅ After</span>"Hi Sarah - quick update. Three things worth flagging this week..."</div>
+  </div>
+
+  <div class="voice-pair">
+    <div class="voice-pair-cell before"><span class="label">❌ Before - Case study headline</span>"Leveraging our best-in-class, full-funnel methodology to drive holistic growth for a leading retail brand."</div>
+    <div class="voice-pair-cell after"><span class="label">✅ After</span>"Barbour: +109% non-brand traffic in 12 months."</div>
+  </div>
+
+  <div class="voice-pair">
+    <div class="voice-pair-cell before"><span class="label">❌ Before - Thought leadership opener</span>"In today's rapidly evolving digital landscape, brands must consider a multitude of factors to remain competitive in an increasingly complex marketplace."</div>
+    <div class="voice-pair-cell after"><span class="label">✅ After</span>"Being seen is not the same as being discovered."</div>
+  </div>
+
+  <div class="voice-pair">
+    <div class="voice-pair-cell before"><span class="label">❌ Before - Slack win post</span>"Huge congratulations to the entire team on an excellent quarter of outstanding hard work and dedication to our client's objectives."</div>
+    <div class="voice-pair-cell after"><span class="label">✅ After</span>"Barbour Q3: +45% global traffic. Shout to Priya, Tom, and the SEO squad."</div>
+  </div>
+
+  <div class="voice-pair">
+    <div class="voice-pair-cell before"><span class="label">❌ Before - Service description</span>"Our award-winning, best-in-class SEO team leverages cutting-edge methodologies to deliver holistic, next-generation organic growth solutions."</div>
+    <div class="voice-pair-cell after"><span class="label">✅ After</span>"We engineer discovery through SEO - the structural presence, authority, and clarity that makes brands findable across search and AI."</div>
+  </div>
+
+  <div class="voice-pair">
+    <div class="voice-pair-cell before"><span class="label">❌ Before - Audit deliverable</span>"Q3 SEO Audit: 47 findings across technical, content, and authority pillars."</div>
+    <div class="voice-pair-cell after"><span class="label">✅ After</span>"Q3 Opportunity Analysis: three Discovery constraints, prioritised by commercial impact."</div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CHECKLIST
+     ============================================================ -->
+<section id="checklist">
+  <span class="section-tag">11 - Pre-Publish Checklist</span>
+  <h2>Before any JF content ships.</h2>
+  <p class="lead">Run this on human-written or AI-generated content. Any unchecked item, rewrite first.</p>
+
+  <div class="checklist">
+    <h3>Voice</h3>
+    <ul>
+      <li>Would a JF person actually say this out loud?</li>
+      <li>Positive, Concise, Provocative, Human - all four pillars present?</li>
+      <li>Active voice throughout?</li>
+      <li>Leads with the point / outcome (not preamble)?</li>
+    </ul>
+
+    <h3>Language</h3>
+    <ul>
+      <li>No banned phrases?</li>
+      <li>No em dashes (banned; use - or restructure)?</li>
+      <li>British English (unless US audience)?</li>
+      <li>No retired language? ("Beyond Performance", "Designed for Discoverability", "Audit", funnel-stage terms, MASTERPIECE/CRAFT/Creative OS)</li>
+      <li>No bad-mouthing of competitors, clients, or peers?</li>
+    </ul>
+
+    <h3>Strategic framing</h3>
+    <ul>
+      <li>Discovery / Discoverability / Discovered used correctly?</li>
+      <li>If client-facing, does it land on Momentum (not "Audit")?</li>
+      <li>If prospect-facing, does it use the Discovery Gap framing?</li>
+      <li>If recruitment, does it speak to Never Settle / Edge of Potential?</li>
+    </ul>
+
+    <h3>Visual (if rendered)</h3>
+    <ul>
+      <li>Lead palette: White, Charcoal #212121, Teal #47FFCE?</li>
+      <li>Logo only in Charcoal or White?</li>
+      <li>Manrope (body) and Söhne Breit Fett (display, if licensed)? Not Inter?</li>
+      <li>Teal used sparingly, not dominating multi-page documents?</li>
+      <li>Purple used only as a support accent, never as a primary background?</li>
+      <li>KPI labels name the metric (not "FY target" - "FY revenue target")?</li>
+      <li>Data tables left-aligned with tabular-nums?</li>
+    </ul>
+
+    <h3>Accuracy</h3>
+    <ul>
+      <li>Every stat is sourced from a JF document - nothing invented?</li>
+      <li>180+ specialists (not 165+)?</li>
+      <li>Dates, names, and titles correct?</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <h2 class="horizon-type">Never settle.<br>Journey further.</h2>
+      <p style="margin-top: 24px;">For questions, asset requests, or brand approvals - get in touch.</p>
+      <p><strong style="color: var(--jf-white);">Victoria Clayton</strong>, Marketing Director<br><a href="mailto:victoria.clayton@journeyfurther.com">victoria.clayton@journeyfurther.com</a></p>
+    </div>
+    <div>
+      <p style="font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--jf-white); margin-bottom: 12px;">Source documents</p>
+      <p class="small" style="color: var(--jf-grey-mid);">JF Brand Guidelines 2026 (51pp)<br>Journey Further Brand Language Guide 2026 (5pp)<br>Journey Further Tone of Voice 2025 (3pp)</p>
+      <p class="small" style="color: var(--jf-grey-mid); margin-top: 16px;">Companion: <code style="color: var(--jf-teal);">_reference/brand-guidelines.md</code></p>
+      <p class="meta">v2.0 · Last updated 2026-04-29 · Replaces v1.1 (archived).</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
